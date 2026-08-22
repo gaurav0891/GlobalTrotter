@@ -114,7 +114,6 @@ ul { list-style: none; }
   padding: 0;
   border-radius: 0;
   filter: drop-shadow(0 0 25px rgba(0, 212, 255, 0.7));
-  animation: pulse 2s infinite ease-in-out;
 }
 .page-loader p {
   font-family: var(--font-heading);

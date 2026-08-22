@@ -3,3 +3,7 @@ node_modules/
 uploads/
 .DS_Store
 dist/
+middleware/
+models/
+routes/
+

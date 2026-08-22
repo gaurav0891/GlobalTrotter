@@ -13,6 +13,7 @@ const tripRoutes = require('./routes/tripRoutes');
 const userRoutes = require('./routes/userRoutes');
 const communityRoutes = require('./routes/communityRoutes');
 const adminRoutes = require('./routes/adminRoutes');
+const destinationRoutes = require('./routes/destinationRoutes');
 
 // Connect to MongoDB
 connectDB();
@@ -34,6 +35,7 @@ app.use('/api/trips', tripRoutes);        // Trip CRUD + itinerary + calendar
 app.use('/api/users', userRoutes);        // User profile
 app.use('/api/community', communityRoutes); // Community feed
 app.use('/api/admin', adminRoutes);       // Admin panel
+app.use('/api/destinations', destinationRoutes); // Destinations catalog
 
 // Health check
 app.get('/', (req, res) => {
